@@ -1,9 +1,4 @@
-all:
-	make rgfw_opengl2/rgfw-nuklear
-	make rgfw_opengl3/rgfw-nuklear
-	make rgfw_opengl4/rgfw-nuklear
-	make rgfw_vulkan/rgfw-nuklear
-	make rgfw_rawfb/rgfw-nuklear
+all: rgfw_opengl2/rgfw-nuklear rgfw_opengl3/rgfw-nuklear rgfw_opengl4/rgfw-nuklear rgfw_rawfb/rgfw-nuklear
 
 rgfw_opengl2/rgfw-nuklear: rgfw_opengl2/*
 	cd rgfw_opengl2 && make
